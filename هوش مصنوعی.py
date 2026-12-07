@@ -2,15 +2,6 @@
 # Version: 1.6.3
 # Author: Reza Mohaddesi
 
-pas1="1212"
-pas2=input("Enter Your Passvord: ")
-if pas1 == pas2:
-    print("")
-else:
-    print("Wrong Passvord")
-    print("Bye👋")
-    exit()
-
 for i in range (100):
     print("Welcome".center(60))
 
