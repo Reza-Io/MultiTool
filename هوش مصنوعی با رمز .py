@@ -1,6 +1,6 @@
 # Project: MultiTool
 # Version: 1.6.3
-# Author: Reza 
+# Author: Reza Mohaddesi
 
 pas1="1212"
 pas2=input("Enter Your Passvord: ")
