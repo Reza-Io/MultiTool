@@ -16,9 +16,6 @@ git clone https://github.com/Reza-Io/MultiTool.git
 cd MultiTool
 
 # Open the first and best version
-python "هوش مصنوعی با رمز .py"
-
-# Or execute the direct-access variant
 python "MultiToolبرنامه.py"
 
 Authentication
