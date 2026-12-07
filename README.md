@@ -34,6 +34,6 @@ Expansion of physical unit conversion factors (volume, temperature, and imperial
 Author & References
 # Author: Reza Mohaddesi (@Reza-Io)
 # Project Repository: GitHub — Reza-Io/MultiTool
-# Current Release: Version 1.6.3
+# Stable Version: Version 1.6.3
 References
 Python Software Foundation. (2026). Command line and environment: Interface options & script invocation. Python 3 Documentation.
