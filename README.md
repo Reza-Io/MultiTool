@@ -15,7 +15,7 @@ In accordance with standard script execution procedures documented in the Python
 git clone https://github.com/Reza-Io/MultiTool.git
 cd MultiTool
 
-# Open the first and best version
+# Open the password-protected version.
 python "MultiToolبرنامه.py"
 
 Authentication
