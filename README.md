@@ -32,8 +32,8 @@ Adding structured exception handling for non-numeric input values.
 Dynamic current-year retrieval for the age calculator module.
 Expansion of physical unit conversion factors (volume, temperature, and imperial metrics).
 Author & References
-Author: Reza Mohaddesi (@Reza-Io)
-Project Repository: GitHub — Reza-Io/MultiTool
-Current Stable Release: Version 1.6.3
+# Author: Reza Mohaddesi (@Reza-Io)
+# Project Repository: GitHub — Reza-Io/MultiTool
+# Current Stable Release: Version 1.6.3
 References
 Python Software Foundation. (2026). Command line and environment: Interface options & script invocation. Python 3 Documentation.
