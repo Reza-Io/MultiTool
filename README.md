@@ -15,11 +15,11 @@ In accordance with standard script execution procedures documented in the Python
 git clone https://github.com/Reza-Io/MultiTool.git
 cd MultiTool
 
-# Run the password-protected version
+# Open the first and best version
 python "هوش مصنوعی با رمز .py"
 
 # Or execute the direct-access variant
-python "هوش مصنوعی بدون رمز.py"
+python "MultiToolبرنامه.py"
 
 Authentication
 For the password-protected edition, enter the predefined security key at the initial prompt:
