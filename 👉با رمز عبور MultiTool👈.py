@@ -7,7 +7,7 @@ pas2=input("Enter Your Passvord: ")
 if pas1 == pas2:
     print("")
 else:
-    print("Wrong Passvord")
+    print("Wrong Passvord🔒")
     print("Bye👋")
     exit()
 
