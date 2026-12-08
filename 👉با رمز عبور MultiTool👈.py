@@ -1,5 +1,5 @@
 # Project: MultiTool
-# Version: 1.6.3
+# Version: 1.6.4
 # Author: Reza Mohaddesi
 
 pas1="1212"
@@ -20,7 +20,7 @@ for i in range (100):
 
     if adad == '1' :                                       # تشخیص نمرات و معدل
         name=input("Enter Your Name: ")
-        print(f"Hello {name}🙋‍♂️")
+        print(f"Hello {name}🙋")
 
         num1=float(input("Enter Your Avg Or Score: "))
         if 0<= num1 <=10:
@@ -30,7 +30,7 @@ for i in range (100):
         elif 17< num1 <=20:
             print('Alliy🟩')
         else:
-            print('🚫Error🚫')
+            print('Error🚫')
 
         print(f"Bye {name}👋")
 
@@ -50,7 +50,7 @@ for i in range (100):
         print("Bye👋")
 
     elif adad == '4' :                                         # تشخیص سن از روی تاریخ تولد
-        print("1.Iran🇮🇷:\n2.Amrika🇺🇸:")
+        print("1.Iran:\n2.Amrika:")
         adad1=input("1 Or 2: ")
 
         if adad1 == '1' :
@@ -60,7 +60,7 @@ for i in range (100):
                 age=1405 - tarikh
                 print(age)
             else:
-                print("🚫Error🚫")
+                print("Error🚫")
 
         elif adad1 == '2' :
             tarikh=float(input("Enter Your Date Of Birth: "))
@@ -69,7 +69,7 @@ for i in range (100):
                 age=2027 - tarikh
                 print(age)
             else:
-                print("🚫Error🚫")
+                print("Error🚫")
 
         else :
             print("Wrong choice!")
@@ -86,11 +86,11 @@ for i in range (100):
                     avg2=(avg1 / 3)
                     print(f"Your Avg: {avg2}")
                 else:
-                    print("🚫Error🚫")
+                    print("Error🚫")
             else:
-                print("🚫Error🚫")
+                print("Error🚫")
         else:
-            print("🚫Error🚫")
+            print("Error🚫")
         print("Bye👋")
 
     elif adad == '6' :                                          # ماشین حساب
