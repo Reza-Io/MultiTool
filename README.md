@@ -22,7 +22,9 @@ python "MultiToolبرنامه.py"
 
 Authentication
 For the password-protected edition, enter the predefined security key at the initial prompt:
-Default Passcode: 1212
+
+Default Passcode: "Enter"
+
 If authenticated, the program displays the centered banner and initiates the interactive selection loop. Entering an incorrect passcode terminates execution immediately.
 Security, Logic Notes & Future Roadmap
 Input & Logic Observations
