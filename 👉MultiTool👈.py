@@ -1,14 +1,13 @@
 # Project: MultiTool
-# Version: 2.2.0
+# Version: 2.3.0
 # Author: Reza Mohaddesi
 
-try:
-    with open(r"E:\سیو های برنامه نویسی\MultiTool\settings Hello and Bye.txt", "r", encoding="utf-8") as file:
-        name3 = file.read()
-except FileNotFoundError:
-    name3 = ""
+from Settings import get_name, save_name
+name3 = get_name()
 
-pas1 = "1212"
+from Settings import get_password, save_password
+pas1 = get_password()
+
 pas2=input("Enter Your Password: ")
 if pas1 == pas2 :
     print("")
@@ -238,20 +237,34 @@ for i in range (100) :
         print("_"* 80)
         print("⚙ Settings ⚙\n".center(60))
 
-        print("1.Set Name For Hello And Bye:\n2.About:")
-        adad4=input("1 Or 2: ")
+        print("1.Set Name For Hello And Bye:\n2.Set Password:\n3.About")
+        adad4=input("1 Or 2 Or 3: ")
 
         if adad4 == '1' :
             name3=input("\nA Name For Hello and Bye: ")
 
-            with open(r"E:\سیو های برنامه نویسی\MultiTool\settings Hello and Bye.txt", "w", encoding="utf-8") as f:
-                f.write(name3)
-                
-            print("Done ✔")
+            save_name(name3)
             
+            print("Done ✔")
+
         elif adad4 == '2' :
+            pas3=input("\nEnter Password Now: ")
+
+            if pas3 == pas1 :
+                print("Ok🔓")
+
+                pas1=input("\nEnter Password New: ")
+
+                save_password(pas1)
+
+                print("Done ✔")
+
+            else :
+                print("Incorrect Password🔒")
+
+        elif adad4 == '3' :
             print("\n# Project: MultiTool     # Author: Reza Mohaddesi")
-            print("# Version: 2.2.0         # GitHub Link: https://github.com/Reza-Io/MultiTool")
+            print("# Version: 2.3.0         # GitHub Link: https://github.com/Reza-Io/MultiTool")
         
         else :
             print("\nInvalid Choice!")
