@@ -1,5 +1,5 @@
 # Project: MultiTool
-# Version: 2.3.1
+# Version: 2.3.2
 # Author: Reza Mohaddesi
 
 from Settings import get_name, save_name
@@ -27,7 +27,7 @@ for i in range (100) :
         print(f"\nHello {name3}🙋")
 
         try :
-            num1=float(input("Enter Your Avg Or Score: "))
+            num1=float(input("Enter Your Average Or Score: "))
             if 0<= num1 <=10 :
                 print("Zaiif🟥")
             elif 10< num1 <=17 :
@@ -54,10 +54,10 @@ for i in range (100) :
         print(f"\nHello {name3}🙋")
 
         name1=input("Enter Your Name: ")
-        name2=input("Enter Your Family: ")
+        name2=input("Enter Your Last Name: ")
         k=input("Enter Your National ID: ")
         t=input("Enter Your Date: ")
-        print(f"\nName: {name1}\t\tFamily: {name2}\nNational ID: {k}\t\tDate: {t}")
+        print(f"\nName: {name1}\t\tLast Name: {name2}\nNational ID: {k}\t\tDate: {t}")
 
         print(f"Bye {name3}👋")
 
@@ -69,23 +69,23 @@ for i in range (100) :
 
         if adad1 == '1' :
             try :
-                tarikh1=int(input("\nEnter Your Date Of Birth: "))
+                tarikh1=int(input("\nEnter Your Birth Year: "))
                 if 1300 <= tarikh1 <= 1405 :
                     age=1405 - tarikh1
                     print(age)
                 else :
-                    print("Please Enter Suitable Date Of Birth")
+                    print("Please Enter Valid Date Of Birth")
             except ValueError :
                 print("Please Enter A Number")
 
         elif adad1 == '2' :
             try :
-                tarikh=int(input("\nEnter Your Date Of Birth: "))
+                tarikh=int(input("\nEnter Your Birth Year: "))
                 if 1900 <= tarikh <= 2027 :
                     age=2027 - tarikh
                     print(age)
                 else :
-                    print("Please Enter Suitable Date Of Birth")
+                    print("Please Enter Valid Date Of Birth")
             except ValueError :
                     print("Please Enter A Number")
         else :
@@ -241,19 +241,19 @@ for i in range (100) :
         adad4=input("1 Or 2 Or 3: ")
 
         if adad4 == '1' :
-            name3=input("\nA Name For Hello and Bye: ")
+            name3=input("\nEnter A Name For Hello and Bye: ")
 
             save_name(name3)
             
             print("Done ✔")
 
         elif adad4 == '2' :
-            pas3=input("\nEnter Password Now: ")
+            pas3=input("\nEnter Your Current Password: ")
 
             if pas3 == pas1 :
                 print("Ok🔓")
 
-                pas1=input("\nEnter Password New: ")
+                pas1=input("\nEnter Your New Password: ")
 
                 save_password(pas1)
 
@@ -264,7 +264,7 @@ for i in range (100) :
 
         elif adad4 == '3' :
             print("\n# Project: MultiTool     # Author: Reza Mohaddesi")
-            print("# Version: 2.3.1         # GitHub Link: https://github.com/Reza-Io/MultiTool")
+            print("# Version: 2.3.2         # GitHub Link: https://github.com/Reza-Io/MultiTool")
         
         else :
             print("\nInvalid Choice!")
