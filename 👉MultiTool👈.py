@@ -1,5 +1,5 @@
 # Project: MultiTool
-# Version: 2.3.0
+# Version: 2.3.1
 # Author: Reza Mohaddesi
 
 from Settings import get_name, save_name
@@ -98,11 +98,11 @@ for i in range (100) :
 
         try :
             num1=float(input("Enter Score1: "))
-            if num1 <=20 :
+            if 0 <= num1 <= 20 :
                 num2=float(input("Enter Score2: "))
-                if num2 <=20  :
+                if 0 <= num2 <= 20 :
                     num3=float(input("Enter Score3: "))
-                    if num3 <=20:
+                    if 0 <= num3 <= 20:
                         avg1=(num1 + num2 + num3)
                         avg2=(avg1 / 3)
                         print(f"Your Avg: {avg2}")
@@ -264,7 +264,7 @@ for i in range (100) :
 
         elif adad4 == '3' :
             print("\n# Project: MultiTool     # Author: Reza Mohaddesi")
-            print("# Version: 2.3.0         # GitHub Link: https://github.com/Reza-Io/MultiTool")
+            print("# Version: 2.3.1         # GitHub Link: https://github.com/Reza-Io/MultiTool")
         
         else :
             print("\nInvalid Choice!")
