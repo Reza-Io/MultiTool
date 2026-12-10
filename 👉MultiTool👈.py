@@ -278,4 +278,4 @@ if run:
 
         print("_"* 80)
 
-input("\nPress Enter To Close...")
+input("")
