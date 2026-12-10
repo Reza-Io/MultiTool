@@ -24,7 +24,7 @@ def get_password():
     path = os.path.join(folder, "Settings Password.txt")
     try:
         with open(path, "r", encoding="utf-8") as f:
-            return f.read()
+            return f.read().strip()
     except FileNotFoundError:
         return ""
 
@@ -33,3 +33,5 @@ def save_password(password):
     path = os.path.join(folder, "Settings Password.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(password)
+
+#------------------------------------------------------------
