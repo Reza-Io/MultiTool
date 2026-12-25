@@ -8,9 +8,11 @@ name3 = get_name()
 from Settings import get_password, save_password
 pas1 = get_password()
 
+print("Welcome".center(60))
+
 pas2=input("Enter Your Password: ")
 if pas1 == pas2 :
-    print("")
+    pass
 else :
     print("Incorrect Password🔒")
     print("Bye👋")
@@ -18,9 +20,7 @@ else :
     exit()
 
 for i in range (100) :
-    print("Welcome".center(60))
-
-    print("1.Diagnosis Avg Or Score:\n2.Placing❤ Between Names:\n3.Personal details:\n4.Diagnosis Age:")
+    print("\n1.Diagnosis Avg Or Score:\n2.Placing❤ Between Names:\n3.Personal details:\n4.Diagnosis Age:")
     print("5.Avg of 3 Score:\n6.Calculator:\n7.Diagnosis Even/Odd:\n8.Convert Units:\n9.Exit:\n10.Settings:")
     adad=input("1 Or 2 Or 3 Or 4 Or 5 Or 6 Or 7 Or 8 Or 9 Or 10: ")
 
