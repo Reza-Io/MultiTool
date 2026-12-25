@@ -172,7 +172,6 @@ for i in range (100) :
 
     elif adad == '7' :                                              # تشخیص زوج یا فرد عدد
         print(f"\nHello {name3}🙋")
-
         try :
             adad2=int(input("Enter A Number: "))
 
